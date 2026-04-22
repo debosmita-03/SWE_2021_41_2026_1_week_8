@@ -8,9 +8,12 @@ def even_list(int_list: List[int]) -> List[int]:
 
 def sum_of_squares_of_even(even_int_list: List[int]) -> int:
 
-    # TODO
-    pass
+    total = 0
 
+    for num in even_int_list:
+        total = total + num * num
+
+    return total
 
 def main():
 
